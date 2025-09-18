@@ -35,7 +35,7 @@ A comprehensive tour booking application built with Node.js, Express, and MongoD
 - **File Upload**: Multer with Sharp for image processing
 - **Template Engine**: Pug
 - **Frontend**: Vanilla JavaScript with Parcel bundler
-- **Security**: Helmet, express-rate-limit, mongo-sanitize, xss-clean
+- **Security**: Express-rate-limit, mongo-sanitize, xss-clean
 
 ## 📋 Prerequisites
 
@@ -70,7 +70,7 @@ A comprehensive tour booking application built with Node.js, Express, and MongoD
    EMAIL_FROM=your_email@example.com
    EMAIL_PASSWORD=your_email_password
    STRIPE_SECRET_KEY=your_stripe_secret_key
-   STRIPE_WEBHOOK_SECRET=your_stripe_webhook_secret
+
    ```
 
 4. **Start the development server**
